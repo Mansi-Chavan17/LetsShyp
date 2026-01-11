@@ -59,6 +59,30 @@ Booking Confirmation
 
 ---
 
+## ⚠️ Edge Cases & Limitations
+
+### 🔹 Edge Cases Handled
+- User cannot proceed without entering pickup & drop locations  
+- Package weight must be greater than 0  
+- Bike cannot carry more than 20kg  
+- Truck cannot carry more than 100kg  
+- Automatic vehicle suggestion:
+  - If weight > 20kg → suggest switching to Truck  
+  - If weight ≤ 20kg → suggest switching to Bike  
+- Switching vehicles resets the booking flow correctly  
+- User can edit pickup, drop, or package details from the summary screen  
+
+---
+
+### 🔹 Known Limitations
+- Distance is currently mocked (no real map or GPS integration)  
+- Pricing is based on fixed mock values  
+- No real payment gateway (checkout is simulated)  
+- No user authentication  
+- No driver tracking or ETA  
+
+---
+
 ## 🧪 Mocked Data
 
 Distance, pricing, and booking IDs are mocked.  
